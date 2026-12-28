@@ -1,12 +1,14 @@
 # A Solution to the Gerstenhaber Problem for Three Commuting Matrices
 
-Yan-cheng Lin · Version 1.1 · [Read the paper](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24346423)
+Yan-cheng Lin · Version 1.1 · [Read the paper](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Hexagon 2611.01040v1](https://hexagonmath.org/2611.01040v1) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24346423)
 
 If three endomorphisms of an *n*-dimensional space commute pairwise, their unital algebra has dimension at most *n*. The geometric proof works over every field. It shows how a violation on one finite-length module would force a divisor of violations, then bounds the dimension of its image using two actions on the same module.
 
-The Lean companion proves the complex and characteristic-zero statements. The additional results in Section 6 and the positive-characteristic geometric argument are in the paper. [Guide to the proof and formal statements](verification/guide.md)
+The [Lean proof over arbitrary fields](https://github.com/lin522026298/three-commuting-matrices/blob/54c3e27589c55fa18f8679ef01b1e30feb2a9915/Solution.lean) is registered as [PALOMAR-2026-11-21-000010](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-21-000010&version=1). It extends the formalization described in the preprint. The additional results in Section 6 are proved in the paper.
 
-## Reproduce the formal proofs
+The instructions below reproduce the original v1.1 companion for the complex and characteristic-zero statements. [Guide to the proof and formal statements](verification/guide.md)
+
+## Reproduce the v1.1 formal proofs
 
 Use Python 3.11 or later, Git and [elan](https://lean-lang.org/install/manual/). Run these commands from the repository root on a machine with room for the pinned mathlib cache.
 
